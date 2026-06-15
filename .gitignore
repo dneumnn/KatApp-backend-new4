@@ -1,0 +1,4 @@
+# Local hidden tool directories
+.agents/
+.codex/
+skills-lock.json
